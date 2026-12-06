@@ -1,0 +1,1021 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../weekly/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Daily - Rubin Git Changelog</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#head" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Rubin Git Changelog" class="md-header__button md-logo" aria-label="Rubin Git Changelog" data-md-component="logo">
+      
+  <img src="../assets/rubin-titlebar-imagotype-dark.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Rubin Git Changelog
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Daily
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../releases/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Releases
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../weekly/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Weekly
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Daily
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Rubin Git Changelog" class="md-nav__button md-logo" aria-label="Rubin Git Changelog" data-md-component="logo">
+      
+  <img src="../assets/rubin-titlebar-imagotype-dark.svg" alt="logo">
+
+    </a>
+    Rubin Git Changelog
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../weekly/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Weekly
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daily
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daily
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#head" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HEAD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_12_06" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_12_06
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_12_05" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_12_05
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_12_04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_12_04
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_12_02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_12_02
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_12_01" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_12_01
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_11_30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_11_30
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_11_29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_11_29
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_11_28" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_11_28
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d_2026_11_27" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d_2026_11_27
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>Daily</h1>
+
+<p><em>Last updated: 2026-12-06T13:25:27Z</em></p>
+<h2 id="head">HEAD<a class="headerlink" href="#head" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 0</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_12_06">d_2026_12_06<a class="headerlink" href="#d_2026_12_06" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 0</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_12_05">d_2026_12_05<a class="headerlink" href="#d_2026_12_05" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 3</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ls.st/DM-56113">DM-56113</a></td>
+<td>Create site-specific yaml configs for remote<br>bps/htcondor submissions</td>
+<td><div style="min-width:200px">2026-12-04T16:17:03Z</div></td>
+<td><a href="https://github.com/lsst/drp_pipe/pull/436">drp_pipe</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57252">DM-57252</a></td>
+<td>Prevent IsrTaskLSST from writing images that are<br>all/mostly NaN</td>
+<td><div style="min-width:200px">2026-12-04T23:53:06Z</div></td>
+<td><a href="https://github.com/lsst/ip_isr/pull/455">ip_isr</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57181">DM-57181</a></td>
+<td>LSSTCam DRP error in<br>makeSingleBandRGBCoadd[U,R,I,Z,Y]: "Out of memory<br>during gssv"</td>
+<td><div style="min-width:200px">2026-12-04T19:47:17Z</div></td>
+<td><a href="https://github.com/lsst/pipe_tasks/pull/1362">pipe_tasks</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_12_04">d_2026_12_04<a class="headerlink" href="#d_2026_12_04" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 14</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ls.st/DM-55204">DM-55204</a></td>
+<td>Raise error if template PSF is discontinuous</td>
+<td><div style="min-width:200px">2026-12-03T04:56:58Z</div></td>
+<td><a href="https://github.com/lsst/ap_association/pull/380">ap_association</a>, <a href="https://github.com/lsst/drp_pipe/pull/435">drp_pipe</a><br><a href="https://github.com/lsst/images/pull/119">images</a>, <a href="https://github.com/lsst/ip_diffim/pull/484">ip_diffim</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57333">DM-57333</a></td>
+<td>Reject DiaForcedSources in AP in masked regions</td>
+<td><div style="min-width:200px">2026-12-03T02:46:26Z</div></td>
+<td><a href="https://github.com/lsst/ap_association/pull/379">ap_association</a>, <a href="https://github.com/lsst/ap_pipe/pull/310">ap_pipe</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-56479">DM-56479</a></td>
+<td>Migrate LSST_RUN_TEMP_SPACE to<br>LSST_SHARED_SCRATCH_DIR in BPS PanDA plugin</td>
+<td><div style="min-width:200px">2026-12-02T14:31:06Z</div></td>
+<td><a href="https://github.com/lsst/ctrl_bps_panda/pull/125">ctrl_bps_panda</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57335">DM-57335</a></td>
+<td>Remove raws from DP2 dax_obscore config</td>
+<td><div style="min-width:200px">2026-12-03T00:28:00Z</div></td>
+<td><a href="https://github.com/lsst-dm/dax_obscore/pull/75">dax_obscore</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57290">DM-57290</a></td>
+<td>Fix IndexError plotting bug in fgcm</td>
+<td><div style="min-width:200px">2026-12-02T16:55:01Z</div></td>
+<td><a href="https://github.com/lsst/fgcm/pull/61">fgcm</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57313">DM-57313</a></td>
+<td>Make Middleware release for v30.0.13</td>
+<td><div style="min-width:200px">2026-12-04T03:56:14Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/126">images</a>, <a href="https://github.com/lsst/obs_base/pull/567">obs_base</a>, <a href="https://github.com/lsst/resources/pull/172">resources</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-55873">DM-55873</a></td>
+<td>Add cheatsheet for mapping ExposureF to<br>lsst.images methods</td>
+<td><div style="min-width:200px">2026-12-03T23:37:05Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/94">images</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57340">DM-57340</a></td>
+<td>PiffPsf.computeImage returns an image offset by<br>one pixel at exact half-integer positions</td>
+<td><div style="min-width:200px">2026-12-03T18:40:12Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/124">images</a>, <a href="https://github.com/lsst/meas_extensions_piff/pull/57">meas_extensions_piff</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-56153">DM-56153</a></td>
+<td>Add VisitImage.apply_background</td>
+<td><div style="min-width:200px">2026-12-03T14:47:41Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/122">images</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57327">DM-57327</a></td>
+<td>SkyProjectionAstropyView.pixel_bounds returns<br>bounds in the parent frame instead of the view's<br>local array frame</td>
+<td><div style="min-width:200px">2026-12-02T19:37:50Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/123">images</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57198">DM-57198</a></td>
+<td>Piff breaks test in meas_extensions_piff</td>
+<td><div style="min-width:200px">2026-12-04T02:18:40Z</div></td>
+<td><a href="https://github.com/lsst/meas_extensions_piff/pull/56">meas_extensions_piff</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57307">DM-57307</a></td>
+<td>Skip zero-row tables correctly in TableVStack</td>
+<td><div style="min-width:200px">2026-12-03T17:04:55Z</div></td>
+<td><a href="https://github.com/lsst/obs_base/pull/566">obs_base</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57102">DM-57102</a></td>
+<td>Butler.get() is about 1/3 the speed of curl</td>
+<td><div style="min-width:200px">2026-12-03T20:28:24Z</div></td>
+<td><a href="https://github.com/lsst/resources/pull/171">resources</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57094">DM-57094</a></td>
+<td>Slow finalJob tasks due to lack of connection<br>reuse in _scanner.py</td>
+<td><div style="min-width:200px">2026-12-03T07:27:19Z</div></td>
+<td><a href="https://github.com/lsst/resources/pull/168">resources</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_12_02">d_2026_12_02<a class="headerlink" href="#d_2026_12_02" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 6</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ls.st/DM-57315">DM-57315</a></td>
+<td>Update dataset type name of DECam templates for AP</td>
+<td><div style="min-width:200px">2026-12-01T23:42:10Z</div></td>
+<td><a href="https://github.com/lsst/ap_pipe/pull/309">ap_pipe</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-56109">DM-56109</a></td>
+<td>Small bugs found whilst writing DMTN-352</td>
+<td><div style="min-width:200px">2026-12-02T02:42:21Z</div></td>
+<td><a href="https://github.com/lsst/ctrl_mpexec/pull/378">ctrl_mpexec</a>, <a href="https://github.com/lsst/daf_butler/pull/1432">daf_butler</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57317">DM-57317</a></td>
+<td>Speed up display_matplotlib</td>
+<td><div style="min-width:200px">2026-12-02T05:25:32Z</div></td>
+<td><a href="https://github.com/lsst/display_matplotlib/pull/26">display_matplotlib</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57102">DM-57102</a></td>
+<td>Butler.get() is about 1/3 the speed of curl</td>
+<td><div style="min-width:200px">2026-12-01T23:02:44Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/118">images</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-56418">DM-56418</a></td>
+<td>Fix incorrect filter in raw visits</td>
+<td><div style="min-width:200px">2026-12-02T05:26:41Z</div></td>
+<td><a href="https://github.com/lsst/obs_lsst/pull/723">obs_lsst</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57299">DM-57299</a></td>
+<td>Allow pipeline builds to use the old pkg-config</td>
+<td><div style="min-width:200px">2026-12-01T23:13:03Z</div></td>
+<td><a href="https://github.com/lsst/sconsUtils/pull/155">sconsUtils</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_12_01">d_2026_12_01<a class="headerlink" href="#d_2026_12_01" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 3</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ls.st/DM-57285">DM-57285</a></td>
+<td>Enable override of ivoa:ucd field in Felis column<br>references</td>
+<td><div style="min-width:200px">2026-12-01T02:03:38Z</div></td>
+<td><a href="https://github.com/lsst/felis/pull/209">felis</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57286">DM-57286</a></td>
+<td>Enable deepcopy in lsst.images</td>
+<td><div style="min-width:200px">2026-12-01T00:22:51Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/120">images</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57280">DM-57280</a></td>
+<td>PPDB table ordering and other pre-release schema<br>fixes</td>
+<td><div style="min-width:200px">2026-11-30T21:08:05Z</div></td>
+<td><a href="https://github.com/lsst/sdm_schemas/pull/576">sdm_schemas</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_11_30">d_2026_11_30<a class="headerlink" href="#d_2026_11_30" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 0</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_11_29">d_2026_11_29<a class="headerlink" href="#d_2026_11_29" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 0</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_11_28">d_2026_11_28<a class="headerlink" href="#d_2026_11_28" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 0</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="d_2026_11_27">d_2026_11_27<a class="headerlink" href="#d_2026_11_27" title="Permanent link">&para;</a></h2>
+<p><strong>Tickets merged:</strong> 3</p>
+<table>
+<thead>
+<tr>
+<th>Ticket</th>
+<th>Summary</th>
+<th>Last Merge Date</th>
+<th>Packages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ls.st/DM-9029">DM-9029</a></td>
+<td>replace sconsUtils ".cfg" with pkg_config</td>
+<td><div style="min-width:200px">2026-11-26T16:04:07Z</div></td>
+<td><a href="https://github.com/lsst/afw/pull/840">afw</a>, <a href="https://github.com/lsst/afwdata/pull/9">afwdata</a>, <a href="https://github.com/lsst/alert_packet/pull/64">alert_packet</a><br><a href="https://github.com/lsst/ap_association/pull/374">ap_association</a>, <a href="https://github.com/lsst/ap_pipe/pull/299">ap_pipe</a><br><a href="https://github.com/lsst/astshim/pull/72">astshim</a>, <a href="https://github.com/lsst/base/pull/70">base</a>, <a href="https://github.com/lsst/cbp/pull/17">cbp</a><br><a href="https://github.com/lsst/coadd_utils/pull/40">coadd_utils</a>, <a href="https://github.com/lsst/cp_pipe/pull/375">cp_pipe</a>, <a href="https://github.com/lsst/cpputils/pull/13">cpputils</a><br><a href="https://github.com/lsst/ctrl_bps/pull/252">ctrl_bps</a>, <a href="https://github.com/lsst/ctrl_mpexec/pull/382">ctrl_mpexec</a><br><a href="https://github.com/lsst/daf_base/pull/91">daf_base</a>, <a href="https://github.com/lsst/daf_butler/pull/1449">daf_butler</a>, <a href="https://github.com/lsst/dax_apdb/pull/153">dax_apdb</a><br><a href="https://github.com/lsst/display_ds9/pull/28">display_ds9</a><br><a href="https://github.com/lsst/display_matplotlib/pull/25">display_matplotlib</a>, <a href="https://github.com/lsst/faro/pull/165">faro</a><br><a href="https://github.com/lsst/fgcmcal/pull/161">fgcmcal</a>, <a href="https://github.com/lsst/gauss2d/pull/2">gauss2d</a>, <a href="https://github.com/lsst/gauss2d_fit/pull/3">gauss2d_fit</a><br><a href="https://github.com/lsst/geom/pull/52">geom</a>, <a href="https://github.com/lsst/ip_diffim/pull/480">ip_diffim</a>, <a href="https://github.com/lsst/ip_isr/pull/450">ip_isr</a><br><a href="https://github.com/lsst/jointcal/pull/261">jointcal</a>, <a href="https://github.com/lsst/jointcal_cholmod/pull/7">jointcal_cholmod</a><br><a href="https://github.com/lsst/log/pull/74">log</a>, <a href="https://github.com/lsst/lsst_apps/pull/12">lsst_apps</a>, <a href="https://github.com/lsst/lsst_distrib/pull/51">lsst_distrib</a><br><a href="https://github.com/lsst/lsst_obs/pull/11">lsst_obs</a>, <a href="https://github.com/lsst/meas_algorithms/pull/486">meas_algorithms</a><br><a href="https://github.com/lsst/meas_astrom/pull/224">meas_astrom</a>, <a href="https://github.com/lsst/meas_base/pull/328">meas_base</a><br><a href="https://github.com/lsst/meas_deblender/pull/105">meas_deblender</a><br><a href="https://github.com/lsst/meas_extensions_multiprofit/pull/49">meas_extensions_multiprofit</a><br><a href="https://github.com/lsst/meas_extensions_photometryKron/pull/55">meas_extensions_photometryKron</a><br><a href="https://github.com/lsst/meas_extensions_piff/pull/53">meas_extensions_piff</a><br><a href="https://github.com/lsst/meas_extensions_psfex/pull/89">meas_extensions_psfex</a><br><a href="https://github.com/lsst/meas_extensions_scarlet/pull/142">meas_extensions_scarlet</a><br><a href="https://github.com/lsst/meas_extensions_simpleShape/pull/38">meas_extensions_simpleShape</a><br><a href="https://github.com/lsst/meas_extensions_trailedSources/pull/29">meas_extensions_trailedSources</a><br><a href="https://github.com/lsst/meas_modelfit/pull/120">meas_modelfit</a><br><a href="https://github.com/lsst/modelfit_parameters/pull/1">modelfit_parameters</a>, <a href="https://github.com/lsst/obs_decam/pull/263">obs_decam</a><br><a href="https://github.com/lsst/obs_subaru/pull/513">obs_subaru</a>, <a href="https://github.com/lsst/pex_config/pull/142">pex_config</a><br><a href="https://github.com/lsst/pex_exceptions/pull/31">pex_exceptions</a>, <a href="https://github.com/lsst/pipe_tasks/pull/1358">pipe_tasks</a><br><a href="https://github.com/lsst/psfex/pull/11">psfex</a>, <a href="https://github.com/lsst/resources/pull/163">resources</a><br><a href="https://github.com/lsst/rucio_register/pull/30">rucio_register</a>, <a href="https://github.com/lsst/scarlet_lite/pull/29">scarlet_lite</a><br><a href="https://github.com/lsst/sconsUtils/pull/152">sconsUtils</a>, <a href="https://github.com/lsst/shapelet/pull/50">shapelet</a>, <a href="https://github.com/lsst/skymap/pull/83">skymap</a><br><a href="https://github.com/lsst/sphgeom/pull/118">sphgeom</a>, <a href="https://github.com/lsst/verify/pull/131">verify</a><br><a href="https://github.com/lsst/verify_metrics/pull/45">verify_metrics</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-56622">DM-56622</a></td>
+<td>measureObjectUnforced doesn't work on deep_coadd<br>with missing cell columns/rows</td>
+<td><div style="min-width:200px">2026-11-25T14:10:59Z</div></td>
+<td><a href="https://github.com/lsst/images/pull/115">images</a></td>
+</tr>
+<tr>
+<td><a href="https://ls.st/DM-57206">DM-57206</a></td>
+<td>Fix regression in crosstalk from bad amps in<br>DM-56887</td>
+<td><div style="min-width:200px">2026-11-26T06:02:27Z</div></td>
+<td><a href="https://github.com/lsst/ip_isr/pull/454">ip_isr</a></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy Association of Universities for Research in Astronomy, Inc. (AURA).
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "toc.integrate", "navigation.top"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/tablesort@5.3.0/src/sorts/tablesort.number.min.js"></script>
+      
+        <script src="../javascripts/tablesort-natural.js"></script>
+      
+    
+  </body>
+</html>
